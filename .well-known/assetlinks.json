@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.siraisitaro.degreedojo",
+      "sha256_cert_fingerprints": [
+        "15:2C:C1:5D:D8:31:6C:2B:18:7D:01:05:BC:22:8E:CA:04:CE:A0:0B:9D:CA:C9:4C:4F:C0:4C:37:07:0D:6B:DC"
+      ]
+    }
+  }
+]

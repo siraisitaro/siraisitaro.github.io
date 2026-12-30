@@ -1,0 +1,2 @@
+# Jekyll は . で始まるフォルダを公開しないため、Android アプリの認証用に明示する
+include: [".well-known"]
